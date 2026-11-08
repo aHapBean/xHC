@@ -24,6 +24,7 @@ xHC expands the residual state to N=16 streams, reads all streams, and sparsely 
 
 ## News
 
+- **2026.11** We released [SimpleHC](https://github.com/aHapBean/SimpleHC), which simplifies HC architecture and execution, reducing additional training overhead by 62–76% relative to mHC while maintaining comparable model quality on 15B and 30B MoE models. See the [technical report](https://arxiv.org/abs/2611.05984).
 - **2026.10** We released the [training code](#training), reimplemented using [Megatron-LM](https://github.com/NVIDIA/Megatron-LM), along with efficient Triton kernels for xHC to support further community research. See the [training curves](#training-reproduction).
 - **2026.09** 🎉 xHC has been accepted to **NeurIPS 2026**!
 - **2026.07** We released the [xHC technical report](https://arxiv.org/abs/2607.14530) on arXiv.
